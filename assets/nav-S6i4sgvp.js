@@ -1,0 +1,1 @@
+import{D as e}from"./ui-ZxfORuly.js";import{t}from"./route-Bzvxy6Sp.js";function n(t){let n=e(t);return n?{route:{page:`2v2-team`,id:n.teamId},label:`The team`}:{route:{page:`lists`},label:`My lists`}}var r;function i(e){r=e,t({page:`2v2-game`})}var a=()=>r;export{a as n,i as r,n as t};

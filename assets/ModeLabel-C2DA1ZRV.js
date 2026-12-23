@@ -1,0 +1,1 @@
+import{w as e}from"./ui-ZxfORuly.js";var t=e();function n(){return(0,t.jsx)(`span`,{className:`shrink-0 rounded-md bg-amber-400 px-1.5 py-0.5 text-[0.6875rem] font-black tracking-wider whitespace-nowrap text-[var(--accent-ink)] uppercase`,children:`40k 2v2`})}export{n as t};
